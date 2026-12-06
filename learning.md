@@ -71,3 +71,10 @@ az aks start --resource-group rg-crud-k8s --name my-crud-aks
 ```powershell
 az group delete --name rg-crud-k8s --yes --no-wait
 ```
+
+
+az aks get-credentials --resource-group rg-crud-k8s --name my-crud-aks
+kubectl get pods
+kubectl get service crud-api-service
+
+When you're done testing, pause the cluster with az aks stop --resource-group rg-crud-k8s --name my-crud-aks to save your Student Pack credits.
