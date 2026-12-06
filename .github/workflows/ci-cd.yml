@@ -22,7 +22,7 @@ jobs:
         run: pip install -r app/requirements-dev.txt
 
       - name: Run tests with coverage gate (>95%)
-        run: pytest -v --cov=app --cov-report=term-missing --cov-fail-under=96
+        run: python -m pytest -v --cov=app --cov-report=term-missing --cov-fail-under=96
 
   build-and-deploy:
     needs: test
